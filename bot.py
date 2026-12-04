@@ -3,7 +3,7 @@ import json
 import os
 import telebot
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8492459085:AAGy1qJvdnZIjmNG6oMqf7rto_2qO-xqzhc")
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 DB_FILE = "database.json"
 
 bot = telebot.TeleBot(BOT_TOKEN)
